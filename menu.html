@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+    <div class="header">
+        <h2 class="logo" style="margin-right: 20vw;">Saffron Sunrise</h2>
+        <nav class="navigation">
+            <a href="index.html" id="home" class="active">Home</a>
+            <a href="about.html" id="about">About Us</a>
+            <a href="menu.html" id="menu">Menu</a>
+            <a href="index.html" id = "rese">Reservation</a>
+            <!-- <button id="rese" onclick="scrollToSection('reservation')">Reservation</button> -->
+            <a href="contact.html" id="contact">Contact Us</a>
+        </nav>
+    </div> 
+
+    <div class="image">
+          <div class="img_top" style="filter:brightness(60%)"><img src="img13.jpg"></div>
+    </div>
+
+    <div class ="text">
+        <h1>Our Menu</h1>
+    </div>
+
+    <br><br>
+    <hr style="height: 3px;border:1px solid goldenrod;">
+    <br><br><br> 
+
+    <div class="menu_text">
+        <p style="color:rgb(211, 169, 113);font-family:'Poppins', sans-serif ;font-size: 20px;">Taste The Best</p>
+        <h2 style ="font-family:'Libre Baskerville',serif;font-size: 37px;font-weight: 400;">Discover Our Menu</h2>
+        <br>
+        <img src="section1.png" style="margin: left 25%;"><br>
+        <br>
+        <br>
+        <p style="color:rgb(155,155,155);font-family:'Poppins', sans-serif ;">
+            Even if you're not a great chef, there's nothing to stop you
+            <br>
+            understanding the difference between what tastes good and what
+            <br>
+            dosen't.
+        </p>
+    </div>
+
+    
+    <ul class="menu_row">
+        <button id="btn" onclick="scrollToSection('speciality')">All</button>
+        <button id="btn" onclick="scrollToSection('speciality')">Our Speciality</button>
+        <button id="btn" onclick="scrollToSection('soup')">Soups</button>
+        <button id="btn" onclick="scrollToSection('snacks')">Snacks</button>
+        <button id="btn" onclick="scrollToSection('tandoori&kebab')">Tandoori & Kebabs</button>
+    </ul>
+    <br>
+    <ul class="menu_row">
+        <button id="btn" onclick="scrollToSection('roti')">Roti & Naan</button>
+        <button id="btn" onclick="scrollToSection('chicken')">Chicken In Gravy</button>
+        <button id="btn" onclick="scrollToSection('chineese')">Chineese</button>
+        <button id="btn" onclick="scrollToSection('desserts')">Desserts</button>
+        <button id="btn" onclick="scrollToSection('mocktails')">Mocktails</button>
+    </ul>
+
+    <section id="all">
+        
+    </section>
+    <br>
+    <br>
+    <br>
+    <section id="speciality">
+        <img src = "our-speciality-menu.jpg">
+    </section>
+    <br>
+    <br>
+    <br>
+    <section id="soup">
+        <img src="soups-menu.jpg">
+    </section>
+    <br>
+    <br>
+    <br>
+    <section id="snacks">
+        <img src ="snacks-menu.jpg">
+    </section>
+    <br>
+    <br>
+    <br>
+    <section id="tandoori&kebab">
+        <img src="kebab-1.jpg">
+        <br>
+        <br>
+        <br>
+        <img src="kebab-2.jpg">
+        <br>
+        <br>
+        <br>
+        <img src="kebab-3.jpg">
+    </section>
+    <br>
+    <br>
+    <br>
+    <section id="roti">
+        <img src="rice.jpg">
+    </section>
+    <br>
+    <br>
+    <br>
+    <section id="chicken">
+        <img src="chicken-menu.jpg">
+    </section>
+    <br>
+    <br>
+    <br>
+    <section id="chineese">
+        <img src="chinese-1.jpg">
+        <br>
+        <br>
+        <br>
+        <img src="chinese-2.jpg">
+        <br>
+        <br>
+        <br>
+        <img src="chinese-3.jpg">
+    </section>
+    <br>
+    <br>
+    <br>
+    <section id="desserts">
+        <img src="desert-menu.jpg">
+    </section>
+    <br>
+    <br>
+    <br>
+    <section id="mocktails">
+        <img src="mocktails.jpg">
+    </section>
+    <br>
+    <br>
+    <br>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p>Rajiv Gandhi Main Street, Mumbai, 400054</p>
+                <p>Phone: +1234567890</p>
+                <p>Email: info@saffronsunrise.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <p>Monday : 11am - 11pm</p>
+                <p>Tuesday : 11am - 11pm</p>
+                <p>Wednesday : 11am - 11pm</p>
+                <p>Thursday : 11am - 11pm</p>
+                <p>Friday : 11am - 11pm</p>
+                <p>Saturday : 11am - 11pm</p>
+                <p>Sunday : 11am - 11pm</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social_icons" style="margin-left: 115px;">
+                    <a href="https://www.instagram.com/" target="_blank"><img src="instagram.png" width="40" height="40" style="margin-right: 10px;"></a>
+                    <a href="https://twitter.com/home" target="_blank"><img src="twitter.png" width="40" height="40" style="margin-right: 10px;"></a>
+                    <a href="https://www.facebook.com/" target="_blank"><img src="facebook.png" width="40" height="40" style="margin-right: 10px;"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Saffron Sunrise. All rights reserved.</p>
+        </div>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

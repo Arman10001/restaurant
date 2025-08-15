@@ -1,0 +1,8 @@
+READ ME
+
+1)Only HTML,CSS and JavaScript are used in this project.
+2)You only need VScode to run this project.
+3)Firstly make sure to extract all the files from zip to normal file.
+4)Open all the HTML,one css and one javascript file using vscode by right clicking on the file and choosing "Open with VSCode".
+5)After copying the code, make sure to copy all the images into the same folder.
+6)Now click on GoLive and the project will run on the browser
